@@ -108,6 +108,8 @@ I'm an **AI Full Stack Developer with a backend-first engineering mindset**, foc
 
 | Project | Description | Source Code |
 | :--- | :--- | :---: |
+| **🧭 TripPilot AI** | Multi-agent AI travel planner built with **LangGraph & MCP**, featuring specialist agents, real-time travel integrations, human-in-the-loop approval, guardrails and PostgreSQL memory. | [Code](https://github.com/kartik7310/TripPilot-AI) |
+| **🤖 Agentic RAG** | AI-powered retrieval-augmented generation project exploring agent-based retrieval and intelligent question answering. | [Code](https://github.com/kartik7310/Agentic-Rag) |
 | **🔗 Connexto** | Real-time social platform. Reduced API latency by **75% (420ms → 105ms)** using Redis caching and MongoDB indexing. | [Code](https://github.com/kartik7310/Connectly) |
 | **🎙️ VoiceSaathi** | AI voice-based mock interview platform. Optimized question generation from **4–5s to ~2s**. | [Code](https://github.com/kartik7310/VoiceSaathi) |
 | **🛒 ProductHub** | Modular e-commerce backend with atomic transactions, inventory management, RBAC and Stripe payments. | [Code](https://github.com/kartik7310/ProductHub) |
